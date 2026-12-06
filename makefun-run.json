@@ -1,0 +1,11 @@
+{
+  "bounty": "Bitcoin Price Tomorrow: One Number, One Reason",
+  "bounty_url": "https://make.fun/bounty/u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f",
+  "slug": "u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f",
+  "repo": "zmxnb4l/makefun-bitcoin-price",
+  "entry": "$44,000\nFlat close: the $40,832 low holds, but no catalyst arrives to lift it past $44,000.",
+  "program": "main.py",
+  "output": "/output/entry.txt",
+  "run_at": "2026-12-06T13:59:00+08:00",
+  "status": "ok"
+}
